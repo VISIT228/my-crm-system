@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRM AI System</title>
+    <style>
+        body { font-family: sans-serif; padding: 50px; background: #f0f2f5; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        #chat { height: 200px; border: 1px solid #ddd; overflow-y: auto; padding: 10px; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>AI Документ-Менеджер</h1>
+        <input type="file" id="f"> <button onclick="up()">Навчити AI</button>
+        <div id="chat"></div>
+        <input type="text" id="msg" style="width: 70%"> <button onclick="sh()">Запитати</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
